@@ -6,6 +6,7 @@ from .engine import (
     price_convertible_bond,
     straight_bond_floor,
 )
+from .lm_studio import ConvArbDeskMemo, generate_conv_arb_memo
 from .report import generate_html_report
 
 __all__ = [
@@ -13,5 +14,7 @@ __all__ = [
     "ConvertibleValuation",
     "straight_bond_floor",
     "price_convertible_bond",
+    "ConvArbDeskMemo",
+    "generate_conv_arb_memo",
     "generate_html_report",
 ]
